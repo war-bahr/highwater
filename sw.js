@@ -1,9 +1,9 @@
 /* Highwater offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'highwater-v1-1';
+const CACHE = 'highwater-v1-2';
 const ASSETS = [
   "./",
-  "./assets/index-CWBeGbZF.css",
-  "./assets/index-CpF8GwC5.js",
+  "./assets/index-Dk17QTDH.js",
+  "./assets/index-zhpReHXa.css",
   "./favicon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

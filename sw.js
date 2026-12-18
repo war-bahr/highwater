@@ -1,15 +1,17 @@
 /* Highwater offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'highwater-v2-3-2';
+const CACHE = 'highwater-v2-4-0';
 const ASSETS = [
   "./",
-  "./assets/index-C3fGhzSY.css",
-  "./assets/index-DCu2cvta.js",
+  "./assets/index-CA0yuTKo.js",
+  "./assets/index-H5CCUwfN.css",
   "./favicon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./index.html",
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
+  "./models/elf_f.glb",
+  "./models/elf_m.glb"
 ];
 
 self.addEventListener('install', (event) => {
